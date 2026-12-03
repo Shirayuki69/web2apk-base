@@ -1,0 +1,7 @@
+{
+  "url": "https://example.com",
+  "pull_to_refresh": true,
+  "fullscreen": false,
+  "external_links": true,
+  "theme_color": "#1c1c1a"
+}
